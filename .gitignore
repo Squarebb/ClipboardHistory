@@ -1,0 +1,19 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode
+xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Build output
+ClipboardHistory/Export/
+ClipboardHistory/Icon.iconset/
+
+# Secrets & local config
+.env
+*.xcconfig
