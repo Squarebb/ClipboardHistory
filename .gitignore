@@ -14,6 +14,9 @@ DerivedData/
 ClipboardHistory/Export/
 ClipboardHistory/Icon.iconset/
 
+# AI assistant config (local only)
+CLAUDE.md
+
 # Secrets & local config
 .env
 *.xcconfig
